@@ -1,0 +1,42 @@
+[
+  {
+    "id": "p2",
+    "name": "USB-C Hub",
+    "price": 24.5,
+    "categoryId": "c2",
+    "sku": "p2-002"
+  },
+  {
+    "id": "p3",
+    "name": "Notebook",
+    "price": 5.25,
+    "categoryId": "c1",
+    "sku": "p3-003"
+  },
+  {
+    "id": "p4",
+    "name": "Water Bottle",
+    "price": 12,
+    "categoryId": "c3",
+    "sku": "p4-004"
+  },
+  {
+    "id": "p1772048620966",
+    "name": "Phone",
+    "price": 500,
+    "categoryId": "c1",
+    "sku": "SKU-001"
+  },
+  {
+    "id": "p12",
+    "name": "phone",
+    "price": 1200,
+    "categoryId": "c1"
+  },
+  {
+    "id": "p1772924693459",
+    "name": "Laptop",
+    "price": 1200,
+    "categoryId": "c2"
+  }
+]
