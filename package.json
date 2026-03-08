@@ -1,0 +1,13 @@
+{
+  "name": "catalog-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Week 3 Catalog API starter (Express)",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
